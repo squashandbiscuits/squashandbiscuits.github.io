@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who's Winning? Kids Scoreboard: a score keeper children can run themselves</title>
+<meta name="description" content="A sunny scoreboard for children, for iPhone and iPad. Pick an animal, add the points and watch everyone race to the finish. No adverts, no accounts, no subscription.">
+<meta name="theme-color" content="#ffe68a">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section class="top">
+  <div class="wrap">
+    <div>
+      <p class="brand"><img src="icon-192.png" alt="" width="60" height="60">For iPhone and iPad</p>
+      <h1 class="sign">Who's Winning? <span>Kids Scoreboard</span></h1>
+      <p class="lead">Board games, garden games, sports day or a quiz in the car. This is the scoreboard children can run themselves. They pick an animal, tap in the points and watch everyone race to the finish.</p>
+      <p class="soon">Coming soon to the App Store</p>
+      <p class="small">For iPhone and iPad, in the UK. Free to download.</p>
+    </div>
+    <div class="track" id="track">
+      <p class="say" id="say" aria-live="polite">Tap an animal to give it a point</p>
+      <ol>
+        <li style="--c:#21783d;--n:3"><button type="button" data-name="Frog" aria-label="Add a point for Frog"><img src="pics/frog.svg" alt="" width="60" height="60"></button><b class="pts">3</b></li>
+        <li style="--c:#6b45c2;--n:2"><button type="button" data-name="Fox" aria-label="Add a point for Fox"><img src="pics/fox.svg" alt="" width="60" height="60"></button><b class="pts">2</b></li>
+        <li style="--c:#00737a;--n:2"><button type="button" data-name="Panda" aria-label="Add a point for Panda"><img src="pics/panda.svg" alt="" width="60" height="60"></button><b class="pts">2</b></li>
+        <li style="--c:#c2590e;--n:0"><button type="button" data-name="Lion" aria-label="Add a point for Lion"><img src="pics/lion.svg" alt="" width="60" height="60"></button><b class="pts">0</b></li>
+      </ol>
+      <p class="ends"><span>Start</span><button type="button" id="again" hidden>Race again</button><span>First to 6</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="promises" aria-label="Our promises">
+  <div class="wrap three">
+    <div><h2>No adverts</h2><p>None at all, anywhere. Children never see a price, or a message asking them to buy something.</p></div>
+    <div><h2>Nothing collected</h2><p>No accounts and no tracking. Names and scores stay on your device, and it works without the internet.</p></div>
+    <div><h2>Pay once, or not at all</h2><p>You can keep scoring for free, for good. One payment of 99p adds the extras. There is no subscription.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <h2>How a game works</h2>
+      <ol class="steps">
+        <li><b>Tick who's playing</b><br>From 2 to 8 players, each with their own animal and colour. The family is saved for next time.</li>
+        <li><b>Add the points</b><br>Tap +1, +2, +3, +4 or +5. Or tap You choose for any other number, and to take points away.</li>
+        <li><b>Start the next round</b><br>Every round gets its own row, with the totals along the bottom.</li>
+        <li><b>Finish</b><br>Cue the confetti.</li>
+      </ol>
+      <p class="after">Tapped the wrong thing? Undo puts it right, and any score in the table can be changed later.</p>
+    </div>
+    <div class="phone"><img src="screens/score.webp" loading="lazy" width="660" height="1434" alt="The scoreboard for a Racing Game, part way through round 5. Four players are in columns with their points for each round, and the totals are 16, 15, 10 and 4."></div>
+  </div>
+</section>
+
+<section class="race">
+  <div class="wrap two">
+    <div class="phone"><img src="screens/race.webp" loading="lazy" width="660" height="1434" alt="A race track with a frog in front, then a fox, a panda and a lion. It says 4 more to the finish line."></div>
+    <div>
+      <h2>"Who's winning?"</h2>
+      <p class="intro">There's a big green button for that. The animals run along the track to their places, so even children who can't add up yet can see how it's going.</p>
+      <h3>Two choices, and off you go</h3>
+      <dl class="rules">
+        <div><dt>Who wins?</dt><dd><strong>Most points</strong> for most games. <strong>Fewest points</strong> for games like mini golf.</dd></div>
+        <div><dt>First to what?</dt><dd>10, 20, 50, 100 or any number you like. When someone gets there, the app asks if that's the end. Or choose <strong>No end</strong> and stop when you're ready.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="endings">
+  <div class="wrap">
+    <h2>Three ways to finish</h2>
+    <p class="intro">You know your children. Choose the ending that suits them, tucked away in the grown ups area. They all come with confetti.</p>
+    <div class="three">
+      <div><div class="phone"><img src="screens/winner.webp" loading="lazy" width="660" height="1434" alt="The winner only ending. The frog wears a crown, with thanks to everyone else for playing."></div><h3>Winner only</h3><p>One big proud winner, and a thank you to everyone else.</p></div>
+      <div><div class="phone"><img src="screens/podium.webp" loading="lazy" width="660" height="1434" alt="The podium ending, with 1st, 2nd and 3rd on steps and 4th underneath."></div><h3>The podium</h3><p>1st, 2nd and 3rd on the steps, then every place after.</p></div>
+      <div><div class="phone"><img src="screens/kind.webp" loading="lazy" width="660" height="1434" alt="The kind ending. It says well done to the winner and great game to the other three, with a star each."></div><h3>Kind</h3><p>"Well done" for the winner and "Great game" for everyone else. No places, and a star each. It's always free.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="table">
+  <div class="wrap two wide">
+    <div>
+      <h2>Lay the iPad on the table</h2>
+      <p class="intro">Table mode turns the iPad into a big scoreboard for the middle of the game. The far side's scores are turned round to face them, so nobody has to read upside down.</p>
+    </div>
+    <div class="tablet"><img src="screens/table.webp" loading="lazy" width="900" height="1200" alt="An iPad in table mode, split into four big coloured panels. The two at the top are turned round to face the players on the far side."></div>
+  </div>
+</section>
+
+<section class="animals">
+  <div class="wrap">
+    <h2>24 animals to choose from</h2>
+    <p class="intro">You've met the frog, the fox, the panda and the lion. Here are the other 20.</p>
+    <ul>
+      <li><i style="background:#6b45c2"><img loading="lazy" src="pics/unicorn.svg" alt="" width="70" height="70"></i>Unicorn</li>
+      <li><i style="background:#c2590e"><img loading="lazy" src="pics/penguin.svg" alt="" width="70" height="70"></i>Penguin</li>
+      <li><i style="background:#bf382b"><img loading="lazy" src="pics/tiger.svg" alt="" width="70" height="70"></i>Tiger</li>
+      <li><i style="background:#21783d"><img loading="lazy" src="pics/koala.svg" alt="" width="70" height="70"></i>Koala</li>
+      <li><i style="background:#c22e73"><img loading="lazy" src="pics/rabbit.svg" alt="" width="70" height="70"></i>Rabbit</li>
+      <li><i style="background:#59616e"><img loading="lazy" src="pics/bear.svg" alt="" width="70" height="70"></i>Bear</li>
+      <li><i style="background:#00737a"><img loading="lazy" src="pics/cat.svg" alt="" width="70" height="70"></i>Cat</li>
+      <li><i style="background:#2161c7"><img loading="lazy" src="pics/dog.svg" alt="" width="70" height="70"></i>Dog</li>
+      <li><i style="background:#21783d"><img loading="lazy" src="pics/owl.svg" alt="" width="70" height="70"></i>Owl</li>
+      <li><i style="background:#c22e73"><img loading="lazy" src="pics/monkey.svg" alt="" width="70" height="70"></i>Monkey</li>
+      <li><i style="background:#59616e"><img loading="lazy" src="pics/pig.svg" alt="" width="70" height="70"></i>Pig</li>
+      <li><i style="background:#00737a"><img loading="lazy" src="pics/cow.svg" alt="" width="70" height="70"></i>Cow</li>
+      <li><i style="background:#2161c7"><img loading="lazy" src="pics/mouse.svg" alt="" width="70" height="70"></i>Mouse</li>
+      <li><i style="background:#6b45c2"><img loading="lazy" src="pics/hamster.svg" alt="" width="70" height="70"></i>Hamster</li>
+      <li><i style="background:#c2590e"><img loading="lazy" src="pics/dragon.svg" alt="" width="70" height="70"></i>Dragon</li>
+      <li><i style="background:#bf382b"><img loading="lazy" src="pics/elephant.svg" alt="" width="70" height="70"></i>Elephant</li>
+      <li><i style="background:#00737a"><img loading="lazy" src="pics/hedgehog.svg" alt="" width="70" height="70"></i>Hedgehog</li>
+      <li><i style="background:#2161c7"><img loading="lazy" src="pics/chick.svg" alt="" width="70" height="70"></i>Chick</li>
+      <li><i style="background:#6b45c2"><img loading="lazy" src="pics/octopus.svg" alt="" width="70" height="70"></i>Octopus</li>
+      <li><i style="background:#c2590e"><img loading="lazy" src="pics/dinosaur.svg" alt="" width="70" height="70"></i>Dinosaur</li>
+    </ul>
+  </div>
+</section>
+
+<section class="grown">
+  <div class="wrap">
+    <h2>You're still in charge</h2>
+    <div class="three">
+      <div><h3>Set the family up first</h3><p>Add everyone's name and animal once. Then children just tick who's playing.</p></div>
+      <div><h3>Lock the player list</h3><p>So nobody gets renamed "Smelly" while you're making tea. Children can still change their own animal.</p></div>
+      <div><h3>Keep the keys</h3><p>Settings, sharing a picture and the one purchase all sit behind a times table question.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="price">
+  <div class="wrap">
+    <h2>What's free, and what 99p adds</h2>
+    <p class="intro">Your first 10 games have everything switched on. A game only counts once it's finished. After that, carry on for free or unlock the extras.</p>
+    <div class="cards">
+      <div><h3>Free for good</h3><ul>
+        <li>As many games and rounds as you like</li>
+        <li>Most or fewest points, and first to any number</li>
+        <li>Undo, past games and sharing a picture</li>
+        <li>Who's winning? as a simple list</li>
+        <li>The winner only and kind endings</li>
+        <li>Everyone you've already added, and 12 animals</li></ul></div>
+      <div class="all"><h3>Unlock everything, 99p once</h3><ul>
+        <li>The animal race</li>
+        <li>The podium ending</li>
+        <li>All 24 animals</li>
+        <li>New players, up to 24 saved</li>
+        <li>Win records: who has won the most</li>
+        <li>iPad table mode</li>
+        <li>Family Sharing, so you buy it once for the whole family</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="answers">
+  <div class="wrap">
+    <h2>Things parents ask</h2>
+    <details><summary>Where can I get it?</summary><p>It's coming soon to the App Store, in the UK, for iPhone and iPad with iOS 18 or later. The link will appear here as soon as it's live.</p></details>
+    <details><summary>Which ages is it for?</summary><p>It's made with children of about 5 to 10 in mind. Younger ones can tap the points in with a little help, and grown ups are welcome to play too.</p></details>
+    <details><summary>Which games does it work with?</summary><p>Any game where people score points: card games, board games, bowling, mini golf, quizzes, garden games and ones you've made up. It adds up the points. It doesn't know the rules, so you're still the referee.</p></details>
+    <details><summary>What happens after the 10 games?</summary><p>Nothing is charged and nothing is lost. Children keep playing with the players they have, in a simpler version, and they aren't shown anything about paying. If a child already has one of the extra animals, they keep it.</p></details>
+    <details><summary>What if somebody hates losing?</summary><p>Try the kind ending. Nobody's place is shown, everyone is thanked by name and win records are kept out of sight. The scoreboard and Who's winning? still show the scores during the game.</p></details>
+    <details><summary>Does it need the internet?</summary><p>No. It works in the garden, on a campsite or on a plane. You only need a connection to buy or restore the unlock, or to read the privacy policy.</p></details>
+    <details><summary>Can we play on two devices at once?</summary><p>No. Each device keeps its own scores. Pass one round, or put it in the middle of the table.</p></details>
+    <details><summary>Does it make any noise?</summary><p>No. It's silent, so you can hear the arguments about whose turn it is.</p></details>
+    <details><summary>I've bought it. How do I get it on our other device?</summary><p>Open the grown ups area, answer the times table question and tap Restore purchase. Use the same Apple Account, or one in your Family Sharing group.</p></details>
+    <details><summary>How do I get help?</summary><p>Email us at <a href="mailto:cl61reb@icloud.com">cl61reb@icloud.com</a> and a real person will reply. Ideas are very welcome too.</p></details>
+  </div>
+</section>
+</main>
+<!-- The black banner to our other apps. Same words and shape on every app's home page. -->
+<aside class="our-apps" aria-labelledby="our-apps-title"><div class="wrap">
+  <img class="our-apps-logo" src="../logo-badge-and-words.svg" width="1488" height="585" loading="lazy" alt="Squash and Biscuits">
+  <h2 id="our-apps-title">Like this app? <span>See what else we've made</span></h2>
+  <div class="our-apps-icons">
+    <img src="../icons/my-homes.webp" width="52" height="52" alt="My Homes">
+    <img src="../icons/dont-say-it.webp" width="52" height="52" alt="Don't say it!">
+    <img src="../icons/paint-by-maths.webp" width="52" height="52" alt="Paint by Maths">
+  </div>
+  <a class="our-apps-button" href="../">See more apps</a>
+</div></aside>
+
+<footer><div class="wrap">
+  <p><strong>Who's Winning? Kids Scoreboard</strong></p>
+  <p>Made by a small family in the UK. No adverts, no tracking, no subscription. This page has no cookies or trackers either.</p>
+  <p>Help and contact: <a href="mailto:cl61reb@icloud.com">cl61reb@icloud.com</a></p>
+  <p><a href="privacy.html">Privacy policy</a></p>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
